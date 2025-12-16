@@ -1,0 +1,5 @@
+{
+  "name": "Beacon Typewriter",
+  "description": "A classic, aesthetically pleasing typing tutor inspired by Mavis Beacon. It features generative lessons via Gemini, real-time muscle memory reinforcement, and a vintage mechanical keyboard visualizer.",
+  "requestFramePermissions": []
+}
